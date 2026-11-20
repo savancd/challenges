@@ -5,13 +5,14 @@
 A small daily practice repo for Python, Bash, and other programming topics.
 
 
-Challenges completed: 11 / $\infty$   
-Last completed: make-shirt2.py   
-Current challenge: 012   
+Challenges completed: 13 / $\infty$   
+Last completed: describe_city.py  
+Current challenge: 013   
 
 
 ## Progress
 
+- [x] describe_city.py
 - [x] make-shirt2.py
 - [x] body-mass-index.py
 - [x] fake_id_card
@@ -27,39 +28,45 @@ Current challenge: 012
 
 
 ```bash
-
 .
-├── body-mass-index.py
-├── fake_id_card
-│   ├── fake_id_card.py
-│   ├── places.json
-│   └── README.md
-├── guest_list_manager
-│   ├── guest_list.json
-│   └── guest_list.py
-├── hours_to_min.py
-├── life
-│   ├── life_chart.html
-│   ├── life.html
-│   ├── life.ipynb
-│   ├── life.json
-│   ├── life.py
-│   ├── locations.json
-│   ├── personal_life.html
-│   ├── tech.html
-│   └── work_life.html
-├── make-shirt2.py
-├── movie_list
-│   ├── movie_list.py
-│   └── movies.json
-├── packman.py
-├── shopping_list
-│   ├── list.json
-│   └── shopping_list.py
-├── split_calc.py
-├── string_manipulation.py
-└── tuples-unpacking.py
+├── python
+│   ├── body-mass-index.py
+│   ├── describe_city
+│   │   ├── describe_city.json
+│   │   └── describe_city.py
+│   ├── fake_id_card
+│   │   ├── fake_id_card.py
+│   │   ├── places.json
+│   │   └── README.md
+│   ├── guest_list_manager
+│   │   ├── guest_list.json
+│   │   └── guest_list.py
+│   ├── hours_to_min.py
+│   ├── life
+│   │   ├── life_chart.html
+│   │   ├── life.html
+│   │   ├── life.ipynb
+│   │   ├── life.json
+│   │   ├── life.py
+│   │   ├── locations.json
+│   │   ├── personal_life.html
+│   │   ├── tech.html
+│   │   └── work_life.html
+│   ├── make-shirt2.py
+│   ├── movie_list
+│   │   ├── movie_list.py
+│   │   └── movies.json
+│   ├── packman.py
+│   ├── shopping_list
+│   │   ├── list.json
+│   │   └── shopping_list.py
+│   ├── split_calc.py
+│   ├── string_manipulation.py
+│   └── tuples-unpacking.py
+├── README.md
+└── secrets
+    └── README.md
 
-6 directories, 25 files
+9 directories, 29 files
 
 ```
