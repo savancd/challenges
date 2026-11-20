@@ -1,0 +1,28 @@
+{
+  "description": "The starting JSON file is generated with AI for the only purpose of speed. It is edited manualy after creating basic info. Working with  \"Python\" and \"JSON\"",
+  "default_country": "Iceland",
+  "average_population": 5477597,
+  "cities": [
+    {
+      "id": 1,
+      "name": "Reykjavik",
+      "country": "Iceland",
+      "population": 138753,
+      "description": "Capital and largest city of Iceland, and the northernmost capital of a sovereign state. It is known for its geothermal heating and its literary heritage, including the Icelandic sagas."
+    },
+    {
+      "id": 2,
+      "name": "Paris",
+      "country": "France",
+      "population": 2040000,
+      "description": "Capital and largest city of France, located on the Seine. It is known for landmarks such as the Eiffel Tower and the Louvre, and it is divided into 20 arrondissements."
+    },
+    {
+      "id": 3,
+      "name": "Tokyo",
+      "country": "Japan",
+      "population": 14254039,
+      "description": "Capital and most populous city of Japan, and the country's economic and governmental centre. It is home to Shibuya Crossing, the Imperial Palace and Tokyo Skytree."
+    }
+  ]
+}
