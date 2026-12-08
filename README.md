@@ -5,13 +5,14 @@
 A small daily practice repo for Python, Bash, and other programming topics.
 
 
-Challenges completed: 13 / $\infty$   
-Last completed: describe_city.py  
-Current challenge: 013   
+Challenges completed: 14 / $\infty$   
+Last completed: travel-planner.py  
+Current challenge: 014   
 
 
 ## Progress
 
+- [x] travel-planner.py
 - [x] describe_city.py
 - [x] make-shirt2.py
 - [x] body-mass-index.py
@@ -28,6 +29,7 @@ Current challenge: 013
 
 
 ```bash
+tree
 .
 ├── python
 │   ├── body-mass-index.py
@@ -62,11 +64,13 @@ Current challenge: 013
 │   │   └── shopping_list.py
 │   ├── split_calc.py
 │   ├── string_manipulation.py
+│   ├── travel-planner.py
 │   └── tuples-unpacking.py
 ├── README.md
 └── secrets
     └── README.md
 
-9 directories, 29 files
+9 directories, 30 files
+
 
 ```
